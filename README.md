@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I’m currently working on [Cadsense](https://github.com/AadiJo/cadsense)
+I’m currently working on [Cadsense](https://github.com/johari-dev/cadsense)
 
 https://johari-dev.com/
 
